@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+         <meta charset="UTF-8">
+        <meta name="viewport"content="width=device-width, initial-scale=0.1">
+        <title>N'kino- Kategoritë</title>
+        <link rel="preconnect"
+        href="https://fonts.googleapis.com/css2?
+        family=Poppins:wght@400;500;600&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+       <body>
+        <header class="header">
+            <div class="container header-inner">
+                <a href="index.html"
+                class="logo">N'<span>kino</span></a>
+                <button class="menu-btn"
+                id="menuBtn">&#9776;</button>
+                <nav class="nav" id="nav">
+                    <ul>
+                        <li><a
+                            href="index.html">Home</a></li>
+                        <li><a
+                        href="categories.html"
+                    class="active">Categories</a></li>
+                    <li><a
+                        href="about.html">About</a></li>
+                        <li><a
+                        href="login.html">Login</a></li>
+                        <li><a
+                        href+="register.html">Register</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section class="page-title">
+                <div class="container">
+                    <h1>Kategoritë e filmave</h1>
+                    <p>Zgjidh një kategori ose shfletoji të gjitha filmat më poshtë.</p>
+                </div>
+            </section>
+            <section class="section container">
+                <div class="filters"
+                id="filters"
+                 <button class="filter-btn" data-filter="all">Të gjitha</button>
+                <button class="filter-btn" data-filter="komedi">Komedi</button>
+                 <button class="filter-btn" data-filter="aksion">Aksion</button>
+                  <button class="filter-btn" data-filter="Horror">Horror</button>
+                   <button class="filter-btn" data-filter="romance">Romancë</button>
+                    <button class="filter-btn" data-filter="plottwist">Plot Twist</button>
+                     <button class="filter-btn" data-filter="scifi">Sci-Fi</button>
+                      <button class="filter-btn" data-filter="drama">Drama</button>
+                       <button class="filter-btn" data-filter="animuar">Animuar</button>
+            </div>
+            <div class="movies">
+                <article class="movies"
+                id="komedi" data-category="komedi">
+            <img
+        src="image/hangover.jpg"alt="the Hangover">
+        <div class="movie info">
+            <span class="tag">Komedi</span>
+            <h3>The Hangorver</h3>
+            class="meta">2009 &middot; Todd Phillips </p>
+            Tre shokë zgjohen në Las Vegas pas një nate që nuk e mbajnë mend fare. 
+            Dhëndri ka humbur, në tualet ka një tigër dhe kanë vetëm një ditë kohë ta gjejnë para dasmës.
+        </p>
+        </div>
+    </article>
+    <article class="movie" id="aksion" data-category="aksion">
+        <img src=""images/hunger-games.jpg" alt="The Hunger Games">
+        <div class="movie-info">
+            <span class="tag">Aksion</span>
+            <h3>The Hunger Games</h3>
+            <p class="meta">2012 &middot; Gary Ross</p>
+            <p>
+                Në shtetin Panem, cdo vit zgjidhen të rinjë për të luftuar deri në vdekje në një arenë, Katniss. 
+                Everdeen del vullnetare në vend tëmotrës së saj të vogël.
+            </p>
+        </div>
+    </article>
+    <article class="movie" id="horror" data-category="horror">
+        <img src="images/scream.jpg"alt="Scream">
+        <div class="movie info">
+            <span class="tag">Horror</span>
+            <h3>Scream</h3>
+            <p 
+            class="meta">1996 &middot; Wes Craven</p>
+            <p> Në qytetin e vogël Woosboro, një vrasës me maskë i telefonon viktimat me pyetje për filma horror para se t'i sulmojë.
+                 Sidney Prescot duhet të jetë shënjestra e radhës.
+            </p>
+        </div>
+    </article>
+    <article class="movie" id="romance" data-category="romance">
+        <img src="images/eternal-sunshine.jpg"
+        alt="Eternal Sunshine of the Spotless Mind">
+        <div class="movie-info">
+            <span class="tag">Romancë</span>
+            <h3>Eternal Sunshine of the Spotless Mind</h3>
+            <p class="meta">2004 &middot; Michel Gondry</p>
+            <p>
+                Joel zbulon se Clementine e ka fshirë atë nga kujtesa e saj. Vendosë të bëj të njejtën gjë. 
+                Porcedurës kupton se nuk do që ta harrojë.
+            </p>
+        </div>
+        </article>
+         <article class="movie" id="plottwist" data-category="plottwist">
+        <img src="images/incendies.jpg"
+        alt="Incendies">
+        <div class="movie-info">
+            <span class="tag">Plot Twist</span>
+            <h3>Incendies</h3>
+            <p class="meta">2010 &middot; Denis Villeneuve</p>
+            <p>
+                Pas vdekjes së nënës, binjakët Jeanne dhe Simon marrin dy letra; njëra për babin që e mendonin të vdekur, tjetra për një vëlla që nuk e dinin se egzistonte.
+            </p>
+        </div>
+        </article>
+
+        <article class="movie" id="scifi" data-category="scifi">
+        <img src="images/interstellar.jpg"
+        alt="interstellar">
+        <div class="movie-info">
+            <span class="tag">Sci-Fi</span>
+            <h3>Interstellar</h3>
+            <p class="meta">2014 &middot; Christopher Nolan</p>
+            <p>
+                Toka po bëhet gjithnjë e më pak e jetueshme. Ish-piloti Cooper largohet nga familja dhe kalon nëpër një vrimë krimbi për t'o gjetur njerëzimit një shtëpi të re.
+            </p>
+        </div>
+        </article>
+
+        <article class="movie" id="drama" data-category="drama">
+        <img src="images/little-women.jpg"
+        alt="little-women">
+        <div class="movie-info">
+            <span class="tag">Drama</span>
+            <h3>Little Women</h3>
+            <p class="meta">2019 &middot; Greta Gerwig</p>
+            <p>
+                Historia e katër motrave March, Jo, Meg, Amy dhe Beth, që rriten pas Luftës Civile në Amerikë, secila me ëndrrat dhe zgjedhjet e veta.
+            </p>
+        </div>
+        </article>
+
+        <article class="movie" id="animuar" data-category="animuar">
+        <img src="images/coraline.jpg"
+        alt="coraline">
+        <div class="movie-info">
+            <span class="tag">Animuar</span>
+            <h3>Coraline</h3>
+            <p class="meta">2009 &middot; Henery Selick</p>
+            <p>
+                Coraline gjenë një derë të fshehtë në shtëpinë e re që të dërgon në një botë ku gjithcka duket mirë.
+                Por, "Nëna tjetër" me sy prej kopsash ka plane të tjera.
+            </p>
+        </div>
+        </article>
+            </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="container footer-inner">
+                <p> &copy; 2026 N'kino. Të gjitha të drejtat e rezervuara. </p>
+                <p>Projekt në lëndën Dizajni dhe zhvillimi i WEB-it </p>
+            </div>
+        </footer>
+        <script src="js/main.js"></script>
+        <script src="js/categories.js"></script>
+       </body>
+    
+</html>
