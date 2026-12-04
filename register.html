@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="sq">
+    <head>
+        <meta charset="UFT-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>N'kino - Regjistrohu</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+
+        <header class="header">
+            <div class="container header-inner">
+                <a href="index.hteml" class="logo">N'<span>kino</span></a>
+                <button class="menu-btn" id="menuBtn">&#9776;</button>
+                <nav class="nav" id="nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="login.html">Login</a></li>
+                        <li><a href="register.html" class="active">Register</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main class="form-page">
+            <section class="form-box">
+                <h1>Regjistrohu</h1>
+                <p class="form-sub">Krijo një llogari falas në N'kino.</p>
+
+                <form id="registerForm" novalidate>
+                    <div class="field">
+                        <label for="fullName">Emri dhe mbiemri</label>
+                        <input type="text" id="fullName" placeholder="p.sh Urta Runjeva">
+                    </div>
+
+                    <div class="field">
+                        <label for="regEmail">Email</label>
+                        <input type="email" id="regEmail" placeholders="email@shembull.com">
+                    </div>
+
+                    <div class="field">
+                        <label for="regPassword">Fjalëkalimi</label>
+                        <div class="password-wrap">
+                            <input type="password" id="regPassword" placeholder="Të paktën 6 karaktere">
+                            <button type="button" class="toggle-pass" data-target="regPassword">Shfaq</button>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="confirmPassword">Konfirmo fjalëkalimin</label>
+                        <div class="password-wrap">
+                            <input type="password" id="confirmPassword" placeholder="Shkruaje përsëri">
+                            <button type="button" class="toggle-pass" data-target="confirmPassword">Shfaq</button>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="genre">Zhanri i Preferuar</label>
+                        <select id="genre">
+                            <option value="">-- Zgjidh një zhanër --</option>
+                            <option value="komedi">Komedi</option>
+                            <option value="aksion">Aksion</option>
+                            <option value="horror">Horror</option>
+                            <option value="romance">Romancë</option>
+                            <option value="plottwist">Plot Twist</option>
+                            <option value="scifi">Sci-Fi</option>
+                            <option value="drama">Dramë</option>
+                            <option value="animuar">Animuar</option>
+                        </select>
+                    </div>
+                    
+                    <div class="field">
+                        <span class="label">Ku i shikon filmat më shpesh?</span>
+                        <div class="radio-group">
+                            <label><input type="radio" name="watch" value="kinema"> Në kinema</label>
+                            <label><input type="radio" name="watch" value="shtepi"> Në shtëpi</label>
+                            <label><input type="radio" name="watch" value="telefon"> Në telefon</label>
+                        </div>
+                    </div>
+
+                    <div class="field checkbox-field">
+                        <input type="checkbox" id="terms">
+                        <label for="terms">Pajtohem me kushtet e përdorimit</label>
+                    </div>
+
+                    <p class="message" id="registerMessage"></p>
+                    <button type="submit" class="btn-full">Regjistrohu</button>
+                </form>
+
+                <p class="form-link">Ke llogari? <a href="login.html">Kycu këtu</a></p>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container footer-inner">
+                <p>&copy; 2026 N'kino, Të gjitha të drejtat e rezervuara.</p>
+                <p>Projekt për lëndën e Programimit në Web</p>
+            </div>
+        </footer>
+        
+        <script src="js/main.js"></script>
+        <script src="js/forms.js"></script>
+    </body>
+</html>
