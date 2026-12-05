@@ -9,7 +9,7 @@
     --radius: 8px;
 } 
 
-* {
+*{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -185,7 +185,7 @@ img {
     align-items: flex-start;
 }
 
-slide.text h2 {
+.slide-text h2 {
     font-size: 2.5rem;
     line-height: 1.2;
     margin-bottom: 10px;
@@ -217,6 +217,9 @@ slide.text h2 {
 
 .prev {
     left: 15px;
+}
+.next {
+    right: 15px;
 }
 
 .dots {
@@ -326,3 +329,339 @@ slide.text h2 {
 .page-title p {
     color: var(--gray);
 }
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.filter-btn {
+    background-color: var(--bg-light);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: var(--red);
+    border-color: var(--red);
+}
+
+.movies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.movie{
+    flex: 0 1 calc(25% - 19px);
+    background-color: var(--bg-light);
+    border:1px solid var(--border);
+    border-radius: var(--radius);
+    overflow:hidden;
+    display: flex;
+    flex-direction:column;
+    scroll-margin-top:90px;
+    transition:transform 0.2s;
+
+}
+.movie:hover {
+    transform: translateY(-5px);
+}
+
+.movie img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    background-color: #2a2a2a;
+
+}
+
+.movie-info {
+    padding: 15px;
+}
+
+.movie-info h3 {
+    font-size: 1.1rem;
+    line-height: 1.3;
+}
+.meta {
+    color: var(--red);
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+}
+
+.movie-info p:last-child{
+    color: var(--gray);
+    font-size: 0.9rem;
+}
+
+.hidden {
+    display: none;
+}
+
+.about-layout {
+    display: flex;
+    gap: 25px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    align-items: flex-start;
+}
+
+.about-main {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.about-main h2 {
+    margin-bottom: 10px;
+}
+
+.about-main p {
+    color: var(--gray);
+}
+
+.features{
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+.feature {
+    flex: 1;
+    border-left: 3px solid var(--red);
+    padding-left: 15px;
+}
+.feature h3 {
+    font-size: 1rem;
+}
+.about-aside {
+    flex: 1;
+}
+.about-aside h3 {
+    color: var(--red);
+    margin-bottom: 10px;
+}
+.about-aside p {
+    color: var(--gray);
+    margin-bottom: 15px;
+}
+.contact-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+.form-box {
+    width: 100%;
+    max-width: 450px;
+    background-color: var(--bg-light);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 35px;
+}
+.form-sub {
+    color: var(--gray);
+    margin-bottom: 25px;
+}
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 18px;
+}
+
+.field label,
+.field .label {
+    font-size: 0.9rem;
+}
+.field input[type="text"],
+.field input[type="email"],
+.field input[type="password"],
+.field select {
+    width: 100%;
+    padding: 10px 12px;
+    background-color: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+.field input:focus, 
+.field select:focus {
+    outline: none;
+    border-color: var(--red);
+}
+.password-wrap {
+    display: flex;
+    gap: 8px;
+}
+.password-wrap input {
+    flex: 1;
+}
+.toggle-pass {
+    background-color: var(--border);
+    color: var(--text);
+    border: none;
+    border-radius: var(--radius);
+    padding: 0 14px;
+    font-family: inherit;
+    cursor: pointer;
+}
+.radio-group {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+.checkbox-field {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+.message {
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    min-height: 1.2em;
+}
+.message.error {
+    color: #ff6b6b;
+}
+.message.success {
+    color: #4cd964;
+}
+.form-link {
+    text-align: center;
+    margin-top: 20px;
+    color: var(--gray);
+}
+.form-link a{
+    color: var(--red);
+}
+
+.footer {
+    background-color: #000;
+    border-top: 1px solid var(--border);
+    padding: 25px 0;
+    color: var(--gray);
+    font-size: 0.85rem;
+}
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+@media (max-width: 900px) {
+    .movie {
+        flex-basis: calc(50% - 13px);
+    }
+    .home-bottom,
+    .about-layout {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .slider {
+        height: 400px;
+    }
+    .slide-text {
+        max-width: 50%;
+    }
+    .slide-text h2 {
+        font-size: 2rem;
+    }
+    .slide img {
+        right: 5%;
+    }
+}
+@media (max-width: 600px) {
+    .menu-btn {
+        display: block;
+    }
+    .nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: #000;
+        border-bottom: 1px solid var(--border);
+    }
+    .nav.open {
+        display: block;
+    }
+    .nav ul {
+        flex-direction: column;
+        gap: 0;
+        padding: 10px 20px;
+    }
+    .nav li {
+        padding: 10px 0;
+    }
+    .slider {
+        height: 340px;
+    }
+    .slide img {
+        right: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 0;
+        opacity: 0.35;
+    }
+    .slide-text{
+        left: 20px;
+        right: 20px;
+        max-width: none;
+    }
+    .slide-text h2 {
+        font-size: 1.6rem;
+    }
+    .slider-btn {
+        display: none;
+    }
+    .movie {
+        flex-basis: 100%;
+    }
+    .week-movie,
+    .features {
+        flex-direction: column;
+    }
+    .week-movie img {
+        width: 100%;
+        height: 250px;
+    }
+    .footer-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+    .form-box {
+        padding: 25px 20px;
+    }
+}
+
+
+
