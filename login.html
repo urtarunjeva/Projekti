@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html>
+<html lang="sq">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>N'kino - Kyçu</title>
         <link rel="preconnect"
         href="https://fonts.googleapis.com">
-        <link href="https://fonts.googleapis.com/css2? family=Poppins:wght@400; 500; 600 &display= swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="css/style.css">
     </head>
     <body>
@@ -20,7 +20,7 @@
                     <a href="index.html">Home</a>
                 </li>
                 <li>
-                    <a href="Categories"></a>
+                    <a href="categories.html">Categories</a>
                 </li>
                 <li>
                     <a href="about.html">About</a>
@@ -37,20 +37,20 @@
             </div>
         </header>
         <main class="form-page">
-            <selection class="form-box">
+            <section class="form-box">
                 <h1>Kyçuni</h1>
                 <p class="form-sub">Mirë se u ktheve! Shkruaj të dhënat e tua.</p>
                 
                 <form id="loginForm" novalidate>
                     <div class="field">
                         <label for="loginEmail">Email</label>
-                        <input type="email" id="logonEmail" placeholder="emri@shembull.com">
+                        <input type="email" id="loginEmail" placeholder="emri@shembull.com">
                     </div>
                     <div class="field">
                         <label for="loginPassword">Fjalëkalimi</label>
                         <div class="password-wrap">
                             <input type="password" id="loginPassword" placeholder="Shkruaj fjalëkalimin">
-                            <button type="button"class="toggle-pass" data target="loginPassword">Shfaq</button>
+                            <button type="button" class="toggle-pass" data-target="loginPassword">Shfaq</button>
                         </div>
                     </div>
                     <div class="field checkbox-field">
@@ -60,8 +60,8 @@
                     <p class="message" id="loginMessage"></p>
                     <button type="submit" class="btn btn-full">Kyçu</button>
                     </form>
-                   <p class="form-link">Nuk ke llogari?<a href="register.html">Regjistrohu këtu</a></p>
-            </selection>
+                   <p class="form-link">Nuk ke llogari? <a href="register.html">Regjistrohu këtu</a></p>
+            </section>
         </main>
         <footer class="footer">
             <div class="container footer-inner">
@@ -70,6 +70,6 @@
             </div>
         </footer>
         <script src="js/main.js"></script>
-        <script src=":js/forms.js"></script>
+        <script src="js/forms.js"></script>
     </body>
 </html>
