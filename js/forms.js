@@ -22,8 +22,8 @@ if (registerForm) {
         const terms = document.getElementById("terms").checked;
         const msg = document.getElementById("registerMessage");
 
-        if (name=== "" || email === "" || password === ""){
-            | showMessage(msg, "Ju lutem plotësoni të gjitha fushat.", "error");
+         if (name === "" || email === "" || password === "") {
+            showMessage(msg, "Ju lutem plotësoni të gjitha fushat.", "error");
         } else if (!isValidEmail(email)){
             showMessage(msg, "Email-i nuk është në formatin e duhur.","error");
         } else if (password.length < 6){
@@ -65,8 +65,8 @@ if (loginForm) {
         const msg = document.getElementById ("loginMessage");
         const savedUser = JSON.parse (localStorage.getItem("nkinoUser"));
 
-        if (email === "" || password === ""){
-        |   showMessage(msg,"Shkruani email-in dhe fjalëkalimin.", "error");    
+       if (email === "" || password === "") {
+            showMessage(msg, "Shkruani email-in dhe fjalëkalimin.", "error");    
         } else if (!isValidEmail(email)){
             showMessage(msg, "Email-i nuk është në formatin e duhur.", "error");
         } else if (savedUser === null || savedUser.email !== email || savedUser.password !== password){
