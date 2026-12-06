@@ -47,8 +47,8 @@ if (registerForm) {
             showMessage(msg, "Llogaria u krijua me sukses! Po ju dërgojmë te Login...","success");
             registerForm.reset();
 
-            setTimeout(function(){
-            | window.location.href = "login.html";
+            setTimeout(function () {
+                window.location.href = "login.html";
             }, 1500);
         }
     });
@@ -74,12 +74,9 @@ if (loginForm) {
         } else {
             showMessage(msg, "Mirë se erdhe, " + savedUser.name + "!", "success");
 
-            setTimeout (function(){
-            |    window.location.href = "index.html";
-            },1500);
+            setTimeout(function () {
+                window.location.href = "index.html";
+            }, 1500);
         }
     });
-    }
-
-    
-        
+}
