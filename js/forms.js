@@ -1,6 +1,6 @@
 function showMessage(element, text, type) {
     element.textContent = text;
-    element.className = "message" + type;
+    element.className = "message " + type;
 }
 
 function isValidEmail (email){
@@ -70,7 +70,7 @@ if (loginForm) {
         } else if (!isValidEmail(email)){
             showMessage(msg, "Email-i nuk është në formatin e duhur.", "error");
         } else if (savedUser === null || savedUser.email !== email || savedUser.password !== password){
-            showMessage(msg, "Email-i ose fjalëkalimi është i gabim.", "error");
+            showMessage(msg, "Email-i ose fjalëkalimi është gabim.", "error");
         } else {
             showMessage(msg, "Mirë se erdhe, " + savedUser.name + "!", "success");
 
