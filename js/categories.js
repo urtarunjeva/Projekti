@@ -10,13 +10,13 @@ function filterMovies(category){
         }
     });
 
-    filterButtons,forEach(function(btn) {
+    filterButtons.forEach(function(btn) {
         btn.classList.toggle("active", btn.dataset.filter === category);
     });
 }
 
 filterButtons.forEach(function (button) {
-    btn.addEventListener("click", function () {
+    button.addEventListener("click", function () {
         filterMovies(button.dataset.filter);
     });
 });
